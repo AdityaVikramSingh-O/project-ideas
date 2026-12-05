@@ -1,7 +1,7 @@
-# Innovation Platform
+# NOTE on Innovation Platform
 
-### 🌐 Live Demo
+### 🌐 view the HTML file
 
-[Open Innovation Platform](https://innovation-platform-idea.netlify.app/)
+[SITE](https://innovation-platform-idea.netlify.app/)
 
 A platform for collaborative innovation and development.
